@@ -1,0 +1,74 @@
+/* ===========================
+   Food, LLC - Module 3 Styles
+   =========================== */
+
+/* Navbar brand color */
+.navbar-brand {
+  color: #d9534f !important;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* Mobile dropdown menu background */
+#menu-items {
+  background-color: #f0f0f0;
+}
+
+#menu-items ul.nav > li > a {
+  color: #333;
+  font-size: 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+#menu-items ul.nav > li > a:hover {
+  background-color: #ddd;
+  color: #d9534f;
+}
+
+/* The dropdown takes full width (handled by container + navbar-collapse) */
+#menu-items {
+  width: 100%;
+}
+
+/* Page heading */
+.page-heading {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  font-size: 36px;
+  color: #333;
+}
+
+/* Menu sections */
+.menu-section {
+  background-color: #f9f3e8;
+  min-height: 700px;
+  border: 1px solid #e0d5c1;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+}
+
+.section-heading {
+  color: #d9534f;
+  font-weight: bold;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #d9534f;
+}
+
+/* Back to top link */
+.menu-section .text-right a {
+  color: #d9534f;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu-section .text-right a:hover {
+  text-decoration: underline;
+}
+
+/* Paragraph spacing */
+.menu-section p {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
